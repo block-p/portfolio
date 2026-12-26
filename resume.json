@@ -3,17 +3,105 @@
   "github": "https://github.com/block-p",
   "phone_en": "+98 916 853 4507",
   "skills": {
-    "languages": "Go, Rust, Python, TypeScript",
+    "languages": "Go, Rust, C (C23), Python, TypeScript",
     "backend": "REST, WebSocket, Gin, Axum, FastAPI, JWT/RBAC, Rate Limiting",
     "frontend": "Leptos/WASM, HTMX, Astro, Templ",
     "data": "PostgreSQL, Redis, ClickHouse, SQLite",
-    "systems": "Linux, Docker, Networking (SOCKS5, TUN, routing, nftables), D-Bus, GTK4, Android (VpnService), SwiftUI",
+    "systems": "Linux, Docker, D-Bus, BlueZ, oFono, GTK4, Networking (SOCKS5, TUN, routing, nftables), Android (VpnService), SwiftUI",
     "tools": "Git, REST API Architecture"
   },
   "projects": [
     {
+      "url": "https://github.com/block-p/foxray",
+      "tech": "Rust, GPUI, Networking, VPN, Android, SwiftUI",
+      "title": {
+        "en": "Foxray",
+        "fa": "[[Foxray]]"
+      },
+      "date": {
+        "en": "2026",
+        "fa": "۱۴۰۵"
+      },
+      "bullets": {
+        "en": [
+          "Built a cross-platform VPN client with a shared Rust core and 24 published releases across desktop and mobile.",
+          "Desktop (Rust + GPUI) for Linux/Windows/macOS: system tunnel, SOCKS5 + HTTP CONNECT, routing rules, kill switch, Linux per-app split tunneling, and Shield lists.",
+          "Android (Java + VpnService + Keystore) and iOS (SwiftUI + Network Extension, pending on-device validation) over the shared Rust engine."
+        ],
+        "fa": [
+          "توسعه‌ی کلاینت [[VPN]] چندسکویی با هسته‌ی مشترک [[Rust]]، دارای صفحه‌ی رسمی دانلود و ۲۴ نسخه‌ی منتشرشده.",
+          "نسخه‌ی دسکتاپ ([[Rust + GPUI]]) برای لینوکس، ویندوز و [[macOS]]: تانل سیستمی، پروکسی [[SOCKS5/HTTP]]، قوانین مسیریابی، [[Kill Switch]] و تفکیک ترافیک در لینوکس.",
+          "نسخه‌ی اندروید ([[Java + VpnService + Keystore]]) و [[iOS]] ([[SwiftUI + Network Extension]]، در انتظار آزمون روی دستگاه واقعی) بر پایه‌ی هسته‌ی [[Rust]]."
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/block-p/EVlink",
+      "tech": "C23, Linux, D-Bus, BlueZ, SQLite, GTK3",
+      "title": {
+        "en": "EVlink",
+        "fa": "[[EVlink]]"
+      },
+      "date": {
+        "en": "2026",
+        "fa": "۱۴۰۵"
+      },
+      "bullets": {
+        "en": [
+          "Built a native Linux desktop companion for iPhone and Android in C23 with a session D-Bus daemon, CLI, and SQLite storage.",
+          "Integrated BlueZ pairing, PBAP contacts, MAP SMS, oFono HFP call control, iPhone ANCS and Android ADB notifications, plus UxPlay/scrcpy mirroring and GTK 3 alerts."
+        ],
+        "fa": [
+          "توسعه‌ی همراه دسکتاپ لینوکس برای آیفون و اندروید با [[C23]] شامل دیمن [[D-Bus]]، ابزار خط فرمان و ذخیره‌سازی [[SQLite]].",
+          "پشتیبانی از [[BlueZ]]، همگام‌سازی مخاطبان ([[PBAP]])، پیامک ([[MAP]])، تماس ([[oFono HFP]])، اعلان‌های [[ANCS]] و [[ADB]]، اشتراک تصویر [[UxPlay/scrcpy]] و بسته‌بندی دبیان."
+        ]
+      }
+    },
+    {
+      "url": "https://avesta.blockp.ir",
+      "tech": "TypeScript, React, Bun",
+      "title": {
+        "en": "Avesta (live site)",
+        "fa": "اوستا (نسخه‌ی آنلاین)"
+      },
+      "date": {
+        "en": "2026",
+        "fa": "۱۴۰۵"
+      },
+      "bullets": {
+        "en": [
+          "Built a Persian-language web app with interactive lessons and script practice for learning the Avestan language."
+        ],
+        "fa": [
+          "توسعه‌ی وب‌اپلیکیشن فارسی برای آموزش زبان و تمرین خط اوستایی با درس‌های تعاملی."
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/block-p/zen-design",
+      "tech": "Rust, Leptos, Axum, WebAssembly, AI Agents",
+      "title": {
+        "en": "ZenDesign",
+        "fa": "[[ZenDesign]]"
+      },
+      "date": {
+        "en": "2026",
+        "fa": "۱۴۰۵"
+      },
+      "bullets": {
+        "en": [
+          "Built a local-first AI design studio in Rust (Leptos + WebAssembly frontend, Axum server) with zero Node.js or Electron dependencies.",
+          "Generates interactive prototypes, slide decks, and motion films from one prompt (PPTX/PDF/MP4 export) with BYO model and native Persian/RTL support."
+        ],
+        "fa": [
+          "توسعه‌ی استودیوی طراحی هوش مصنوعی لوکال‌فرست با [[Rust]] (فرانت‌اند [[Leptos + WebAssembly]] و سرور [[Axum]]) بدون [[Node.js]] یا [[Electron]].",
+          "تولید پروتوتایپ تعاملی، اسلاید و موشن‌گرافیک با خروجی [[PPTX/PDF/MP4]]، پشتیبانی از مدل‌های دلخواه ([[BYOM]]) و چیدمان بومی فارسی/[[RTL]]."
+        ]
+      }
+    },
+    {
       "url": "https://github.com/block-p/safepin",
-      "tech": "Go, Gin, PostgreSQL, JavaScript, Docker",
+      "tech": "Go, Gin, PostgreSQL, AES-GCM, Docker Compose",
       "title": {
         "en": "SafePin",
         "fa": "[[SafePin]]"
@@ -24,12 +112,31 @@
       },
       "bullets": {
         "en": [
-          "Built an encrypted message-sharing application with browser-side AES-GCM encryption, expiry and view limits.",
-          "Organized the backend into HTTP handlers, services and repositories, and packaged the application with Docker Compose."
+          "Built an encrypted message-sharing app with browser-side AES-GCM encryption, configurable expiry, and view limits.",
+          "Structured the Go backend into handlers, services, and repositories, packaged with Docker Compose."
         ],
         "fa": [
-          "توسعه سامانه اشتراک پیام با رمزنگاری [[AES-GCM]] در مرورگر، زمان انقضا و محدودیت تعداد مشاهده.",
-          "سازمان‌دهی بک‌اند در لایه‌های پردازش درخواست، سرویس و مخزن داده و اجرای سرویس‌ها با [[Docker Compose]]."
+          "توسعه‌ی وب‌اپ اشتراک‌گذاری امن پیام با رمزنگاری [[AES-GCM]] در مرورگر، زمان انقضا و محدودیت تعداد مشاهده.",
+          "ساختاردهی بک‌اند [[Go]] در لایه‌های [[Handler]]، [[Service]] و [[Repository]] و استقرار با [[Docker Compose]]."
+        ]
+      }
+    },
+    {
+      "tech": "Go, WebSocket, ClickHouse, Docker",
+      "title": {
+        "en": "Market Data Collector (private)",
+        "fa": "گردآورنده‌ی داده‌ی بازار (مخزن خصوصی)"
+      },
+      "date": {
+        "en": "2026",
+        "fa": "۱۴۰۵"
+      },
+      "bullets": {
+        "en": [
+          "Built real-time crypto exchange collectors (Nobitex, Wallex, Tabdeal) and a live dashboard stored in ClickHouse with parsing unit tests."
+        ],
+        "fa": [
+          "توسعه‌ی گردآورنده‌های [[WebSocket]] برای صرافی‌های نوبیتکس، والکس و تبدیل به همراه داشبورد لحظه‌ای و ذخیره‌سازی در [[ClickHouse]]."
         ]
       }
     },
@@ -46,20 +153,19 @@
       },
       "bullets": {
         "en": [
-          "Developed a Linux setup and supervision tool for a network tunnel, including route and gateway MAC discovery.",
-          "Added process supervision, configuration generation and shareable connection URIs."
+          "Built a Linux network tunnel setup and supervision tool with automatic route/gateway MAC discovery, config generation, and shareable URIs."
         ],
         "fa": [
-          "توسعه ابزار راه‌اندازی و نظارت بر تونل شبکه در لینوکس، با تشخیص مسیر شبکه و نشانی [[MAC]] دروازه.",
-          "ساخت پیکربندی، نظارت بر فرایند و تولید آدرس اشتراک‌گذاری اتصال."
+          "توسعه‌ی ابزار راه‌اندازی و پایش تونل شبکه در لینوکس با کشف خودکار مسیر، نشانی [[MAC]] دروازه، تولید پیکربندی و لینک اشتراک اتصال."
         ]
       }
     },
     {
-      "tech": "Go, WebSocket, ClickHouse, Docker",
+      "url": "https://github.com/block-p/msi-fan-control",
+      "tech": "Linux, D-Bus, GTK4, Python, Systems",
       "title": {
-        "en": "Market Data Collector (private)",
-        "fa": "گردآورنده داده بازار (مخزن خصوصی)"
+        "en": "MSI Fan Control",
+        "fa": "کنترل فن [[MSI]]"
       },
       "date": {
         "en": "2026",
@@ -67,32 +173,10 @@
       },
       "bullets": {
         "en": [
-          "Built exchange data collectors and a live dashboard for trades and order books from Nobitex, Wallex and Tabdeal.",
-          "Stored market data in ClickHouse and added exchange message parsing tests."
+          "Built a Linux hardware control suite for MSI laptops: privileged D-Bus daemon, GTK4/libadwaita app, SNI tray, GNOME Shell extension, and validated fan curves."
         ],
         "fa": [
-          "توسعه گردآورنده داده معاملات و دفتر سفارش نوبیتکس، والکس و تبدیل به همراه داشبورد زنده.",
-          "ذخیره داده‌ها در [[ClickHouse]] و افزودن تست برای پردازش پیام‌های صرافی‌ها."
-        ]
-      }
-    },
-    {
-      "url": "https://avesta.blockp.ir",
-      "tech": "TypeScript, Bun, React",
-      "title": {
-        "en": "Avesta (live site)",
-        "fa": "اوستا (نسخه‌ی آنلاین)"
-      },
-      "date": {
-        "en": "2026",
-        "fa": "۱۴۰۵"
-      },
-      "bullets": {
-        "en": [
-          "Built a Persian-language web app for learning the Avestan language and script."
-        ],
-        "fa": [
-          "توسعه‌ی وب‌اپ فارسی برای یادگیری زبان و خط اوستایی."
+          "توسعه‌ی ابزار کنترل سخت‌افزار در لینوکس شامل دیمن [[D-Bus]]، رابط [[GTK4/libadwaita]]، آیکون سینی، افزونه‌ی [[GNOME Shell]] و ویرایشگر منحنی فن با اعتبارسنجی ایمنی."
         ]
       }
     }
@@ -146,7 +230,7 @@
     "fa": "پوریا ربیعی راد"
   },
   "summary": {
-    "en": "Backend & Systems Developer building shipped products in Go, Rust, Linux networking, and AI-powered developer tools. Focused on clean modular architecture, data pipelines, and systems-level reliability.",
-    "fa": "توسعه‌دهنده بک‌اند و سیستم با تمرکز بر [[Go]]، [[Rust]]، شبکه در لینوکس و ابزارهای هوش مصنوعی. تجربه‌دار در معماری ماژولار، پایپ‌لاین‌های داده و محصولات چندسکویی."
+    "en": "Backend & Systems Developer building shipped products in Go, Rust, C (C23), Linux networking, and AI-powered developer tools. Focused on clean modular architecture, real-time data pipelines, and systems-level reliability.",
+    "fa": "توسعه‌دهنده‌ی بک‌اند و سیستم با تمرکز بر [[Go]]، [[Rust]]، [[C (C23)]]، ابزارهای شبکه‌ی لینوکس و محصولات هوش مصنوعی. تجربه‌دار در معماری ماژولار، پایپ‌لاین‌های داده‌ی ریل‌تایم و نرم‌افزارهای چندسکویی."
   }
 }
