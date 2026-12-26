@@ -3,11 +3,11 @@
   "github": "https://github.com/block-p",
   "phone_en": "+98 916 853 4507",
   "skills": {
-    "languages": "Go, Rust, Python",
-    "backend": "REST API, WebSocket, Gin, FastAPI, Centrifuge",
-    "frontend": "Templ, HTML, HTMX, Astro",
-    "data": "PostgreSQL, Redis, Redis Pub/Sub, SQLite, ClickHouse",
-    "systems": "Linux, Docker",
+    "languages": "Go, Rust, Python, TypeScript",
+    "backend": "REST, WebSocket, Gin, Axum, FastAPI, JWT/RBAC, Rate Limiting",
+    "frontend": "Leptos/WASM, HTMX, Astro, Templ",
+    "data": "PostgreSQL, Redis, ClickHouse, SQLite",
+    "systems": "Linux, Docker, Networking (SOCKS5, TUN, routing, nftables), D-Bus, GTK4, Android (VpnService), SwiftUI",
     "tools": "Git, REST API Architecture"
   },
   "projects": [
@@ -81,7 +81,7 @@
       "tech": "TypeScript, Bun, React",
       "title": {
         "en": "Avesta (live site)",
-        "fa": "آوستا (نسخهٔ آنلاین)"
+        "fa": "اوستا (نسخه‌ی آنلاین)"
       },
       "date": {
         "en": "2026",
@@ -92,7 +92,7 @@
           "Built a Persian-language web app for learning the Avestan language and script."
         ],
         "fa": [
-          "توسعهٔ وب‌اپ فارسی برای یادگیری زبان و خط اوستایی."
+          "توسعه‌ی وب‌اپ فارسی برای یادگیری زبان و خط اوستایی."
         ]
       }
     }
@@ -146,7 +146,7 @@
     "fa": "پوریا ربیعی راد"
   },
   "summary": {
-    "en": "Backend developer focused on Go, with hands-on experience building REST APIs, real-time data pipelines, and Linux networking tools. Uses PostgreSQL, ClickHouse, and Docker in backend projects.",
-    "fa": "توسعه‌دهنده بک‌اند با تمرکز بر [[Go]] و تجربه ساخت [[REST API]]، پردازش داده‌های بلادرنگ و توسعه ابزارهای شبکه در لینوکس. در پروژه‌های بک‌اند با [[PostgreSQL]]، [[ClickHouse]] و [[Docker]] کار کرده‌ام."
+    "en": "Backend & Systems Developer building shipped products in Go, Rust, Linux networking, and AI-powered developer tools. Focused on clean modular architecture, data pipelines, and systems-level reliability.",
+    "fa": "توسعه‌دهنده بک‌اند و سیستم با تمرکز بر [[Go]]، [[Rust]]، شبکه در لینوکس و ابزارهای هوش مصنوعی. تجربه‌دار در معماری ماژولار، پایپ‌لاین‌های داده و محصولات چندسکویی."
   }
 }
