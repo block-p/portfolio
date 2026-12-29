@@ -12,6 +12,7 @@
   <meta name="twitter:title" content="Pouria Rabiei Rad — Backend & Systems Developer">
   <meta name="twitter:description" content="Backend & Systems Developer building Go, Rust, networking, Linux systems, and AI products.">
   <title>Pouria Rabiei Rad — Backend & Systems Developer</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -99,12 +100,26 @@
     }
 
     .brand {
-      font: 700 22px var(--display);
-      letter-spacing: -.06em;
+      display: inline-flex;
+      align-items: center;
       direction: ltr;
       unicode-bidi: isolate;
+      line-height: 0;
     }
-    .brand span { color: var(--lime); }
+    .brand svg {
+      display: block;
+      height: 28px;
+      width: auto;
+      fill: none;
+      stroke-width: 2.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .brand .ghost { stroke: var(--line-strong); }
+    .brand .draw { stroke: var(--text); }
+    .brand .dot { stroke: var(--accent); stroke-width: 4.4; }
+    .brand:hover .draw path:not(.dot),
+    .brand:focus-visible .draw path:not(.dot) { stroke: var(--accent); }
 
     .nav-links {
       display: flex;
@@ -922,8 +937,7 @@
     }
     html[dir="rtl"] h1,
     html[dir="rtl"] h2,
-    html[dir="rtl"] h3,
-    html[dir="rtl"] .brand {
+    html[dir="rtl"] h3 {
       font-family: 'Vazirmatn', sans-serif;
       letter-spacing: 0;
       line-height: 1.3;
@@ -1141,6 +1155,11 @@
 @media(prefers-reduced-motion:no-preference){
 .mark-inline .draw *{stroke-dasharray:1 1;animation:draw 6s cubic-bezier(.65,0,.35,1) infinite}
 .mark-inline .draw path{animation-delay:.35s;animation-fill-mode:backwards}
+.brand .draw *{stroke-dasharray:1 1;animation:draw 6s cubic-bezier(.65,0,.35,1) infinite;animation-fill-mode:backwards}
+.brand .draw > :nth-child(2){animation-delay:.16s}
+.brand .draw > :nth-child(3){animation-delay:.3s}
+.brand .draw > :nth-child(4){animation-delay:.46s}
+.brand .draw > .dot{animation-delay:.6s}
 @keyframes draw{0%{stroke-dashoffset:1}35%,70%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}
 }
 </style>
@@ -1149,7 +1168,24 @@
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
   <header>
     <div class="wrap nav">
-      <a class="brand" href="#top">PR<span>.</span></a>
+      <a class="brand" href="#top" aria-label="Pouria Rabiei Rad — home">
+        <svg viewBox="0 0 88 40" aria-hidden="true" focusable="false">
+          <g class="ghost">
+            <path pathLength="1" d="M8 32V8h13.2c6.3 0 10.3 3.2 10.3 8.3 0 5.2-4 8.4-10.3 8.4H8"/>
+            <path pathLength="1" d="M42 32V8"/>
+            <path pathLength="1" d="M42 8h13c6.2 0 10.2 3.1 10.2 8 0 5-4 8.2-10.2 8.2H42"/>
+            <path pathLength="1" d="M51 24.2 64.5 32"/>
+            <path pathLength="1" d="M80 29h.01"/>
+          </g>
+          <g class="draw">
+            <path pathLength="1" d="M8 32V8h13.2c6.3 0 10.3 3.2 10.3 8.3 0 5.2-4 8.4-10.3 8.4H8"/>
+            <path pathLength="1" d="M42 32V8"/>
+            <path pathLength="1" d="M42 8h13c6.2 0 10.2 3.1 10.2 8 0 5-4 8.2-10.2 8.2H42"/>
+            <path pathLength="1" d="M51 24.2 64.5 32"/>
+            <path class="dot" pathLength="1" d="M80 29h.01"/>
+          </g>
+        </svg>
+      </a>
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="#work" data-en="Projects" data-fa="پروژه‌ها">Projects</a>
         <a href="#teaching" data-en="Course" data-fa="آموزش">Course</a>
