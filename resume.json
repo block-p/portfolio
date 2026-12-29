@@ -70,11 +70,11 @@
       },
       "bullets": {
         "en": [
-          "Built an installable, on-device speech-to-Markdown web app with TinyASR WebAssembly recognition, a Rune/WebGPU canvas interface, and offline language packs cached in IndexedDB.",
+          "Built an installable, on-device speech-to-Markdown web app with TinyASR WebAssembly recognition, a Rune/WebGPU graphical interface, and offline language packs cached in IndexedDB.",
           "Added Raw, Smart, and Dictation modes with a bilingual English/Persian neural formatter for structured Markdown and word-level transcript playback."
         ],
         "fa": [
-          "توسعه‌ی وب‌اپلیکیشن نصب‌شدنی و روی‌دستگاه برای تبدیل گفتار به [[Markdown]] با تشخیص [[TinyASR WebAssembly]]، رابط بوم [[Rune/WebGPU]] و بسته‌های زبانی آفلاین در [[IndexedDB]].",
+          "توسعه‌ی وب‌اپلیکیشن نصب‌شدنی و روی‌دستگاه برای تبدیل گفتار به [[Markdown]] با تشخیص [[TinyASR WebAssembly]]، رابط گرافیکی [[Rune/WebGPU]] و بسته‌های زبانی آفلاین در [[IndexedDB]].",
           "افزودن حالت‌های [[Raw]]، [[Smart]] و [[Dictation]] با قالب‌بند عصبی دوزبانه‌ی انگلیسی/فارسی برای تولید [[Markdown]] ساخت‌یافته و پخش کلمه‌به‌کلمه‌ی متن."
         ]
       }
