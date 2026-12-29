@@ -58,6 +58,28 @@
       }
     },
     {
+      "url": "https://tinyasr.blockp.ir",
+      "tech": "Rust, WebAssembly, TinyASR, Rune, WebGPU, PWA",
+      "title": {
+        "en": "Voice local",
+        "fa": "[[Voice local]]"
+      },
+      "date": {
+        "en": "2026",
+        "fa": "۱۴۰۵"
+      },
+      "bullets": {
+        "en": [
+          "Built an installable, on-device speech-to-Markdown web app with TinyASR WebAssembly recognition, a Rune/WebGPU canvas interface, and offline language packs cached in IndexedDB.",
+          "Added Raw, Smart, and Dictation modes with a bilingual English/Persian neural formatter for structured Markdown and word-level transcript playback."
+        ],
+        "fa": [
+          "توسعه‌ی وب‌اپلیکیشن نصب‌شدنی و روی‌دستگاه برای تبدیل گفتار به [[Markdown]] با تشخیص [[TinyASR WebAssembly]]، رابط بوم [[Rune/WebGPU]] و بسته‌های زبانی آفلاین در [[IndexedDB]].",
+          "افزودن حالت‌های [[Raw]]، [[Smart]] و [[Dictation]] با قالب‌بند عصبی دوزبانه‌ی انگلیسی/فارسی برای تولید [[Markdown]] ساخت‌یافته و پخش کلمه‌به‌کلمه‌ی متن."
+        ]
+      }
+    },
+    {
       "url": "https://avesta.blockp.ir",
       "tech": "TypeScript, React, Bun",
       "title": {
