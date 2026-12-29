@@ -58,7 +58,7 @@
       }
     },
     {
-      "url": "https://tinyasr.blockp.ir",
+      "url": "https://tinyasr.devs.dev",
       "tech": "Rust, WebAssembly, TinyASR, Rune, WebGPU, PWA",
       "title": {
         "en": "Voice local",
